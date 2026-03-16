@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Go</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <h1>Learning Go Programming language</h1>
+  <main class="container">
+  <div>
+    {{range .}}
+     <section>
+      <h2>{{ .Name }}</h2>
+      <p>Marks: {{.Marks}}</p>
+    </section>
+    {{end}}
+  </div>
+  </main>
+</body>
+</html>

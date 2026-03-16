@@ -1,0 +1,4 @@
+Original: I'm a content of a text file.
+
+Double Content: I'm a content of a text file.
+I'm a content of a text file.
